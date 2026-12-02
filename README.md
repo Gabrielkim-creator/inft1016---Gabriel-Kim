@@ -1,5 +1,6 @@
 echo "# inft1016---Gabriel-Kim" >> README.md
 git init
+Gabriel Kim
 git add README.md
 git commit -m "first commit"
 git branch -M main
