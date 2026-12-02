@@ -43,3 +43,9 @@ Here's an ordered list, with:
 ```
 ![kismet](https://upload.wikimedia.org/wikipedia/commons/0/03/Kismet-IMG_6007-black.jpg)
 [Here's a link!](https://commons.wikimedia.org/wiki/File:Kismet-IMG_6007-black.jpg "kismet")
+
+| Number | Color | Size |
+| ---: | :--- | :---: |
+| 2 | red | 12 |
+| 3 | blue | 14 |
+| 4 | yellow | 16 |
