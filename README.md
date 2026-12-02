@@ -1,4 +1,4 @@
-echo "# inft1016---Gabriel-Kim" >> README.md
+echo "# ---inft1016---Gabriel-Kim" >> README.md
 git init
 Gabriel Kim
 git add README.md
