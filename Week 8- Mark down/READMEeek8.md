@@ -24,7 +24,7 @@ Here's an unordered list, with:
 - Two item
 - Three item
   - Sub-item one!
-  - Sub-item two!
+    - Sub-item two!
 
 Here's an ordered list, with:
 
@@ -34,3 +34,10 @@ Here's an ordered list, with:
  - Item three-A
  - Item three-B
  > This is a block quote. It should be in block quotes! Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+ Inline code: make this `word` incline.
+ Format this text as code.
+ ```python
+ def foo():
+     if not bar:
+         return true
+```
